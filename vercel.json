@@ -1,0 +1,4 @@
+{
+  "buildCommand": "mkdir -p public/data && cp -r web/* public/ && cp data/schemes.json public/data/schemes.json",
+  "outputDirectory": "public"
+}

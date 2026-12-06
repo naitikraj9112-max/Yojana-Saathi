@@ -1,13 +1,19 @@
 services:
   - type: web
     name: yojana-saathi
-    runtime: docker
+    runtime: python
     plan: free
+    buildCommand: pip install -r requirements.txt && pip install --no-deps .
+    startCommand: PYTHONPATH=src python -m yojana_saathi serve --host 0.0.0.0 --port $PORT
     healthCheckPath: /health
     envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      - key: YOJANA_DB_PATH
+        value: /tmp/yojana_saathi.db
+      - key: YOJANA_ENABLE_TTS
+        value: "true"
       - key: SARVAM_API_KEY
         sync: false
       - key: TELEGRAM_BOT_TOKEN
         sync: false
-      - key: YOJANA_ENABLE_TTS
-        value: "true"

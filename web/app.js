@@ -15,30 +15,36 @@ async function initPage() {
   wireEvents();
 }
 
+async function fetchJsonIfOk(url) {
+  try {
+    const res = await fetch(url);
+    if (!res.ok) return null;
+    const ctype = res.headers.get("content-type") || "";
+    if (!ctype.includes("application/json")) return null;
+    return await res.json();
+  } catch {
+    return null;
+  }
+}
+
 async function loadHealthAndBot() {
   const pill = document.getElementById("server-status-pill");
-  try {
-    const [healthRes, botRes] = await Promise.all([
-      fetch("/health"),
-      fetch("/api/bot-info"),
-    ]);
+  const [health, bot] = await Promise.all([
+    fetchJsonIfOk("health"),
+    fetchJsonIfOk("api/bot-info"),
+  ]);
 
-    if (healthRes.ok) {
-      const health = await healthRes.json();
-      const botLive = health.telegram_bot_running ? " · Bot Polling Live" : "";
-      pill.textContent = `${health.schemes_count} Schemes · ${
-        health.sarvam_enabled ? "Sarvam AI Live" : "Rule Engine Ready"
-      }${botLive}`;
-    } else {
-      pill.textContent = "20 Schemes · Telegram Bot Live";
-    }
+  if (health) {
+    const botLive = health.telegram_bot_running ? " · Bot Polling Live" : "";
+    pill.textContent = `${health.schemes_count} Schemes · ${
+      health.sarvam_enabled ? "Sarvam AI Live" : "Rule Engine Ready"
+    }${botLive}`;
+  } else {
+    pill.textContent = "20 Schemes · Telegram Bot Live";
+  }
 
-    if (botRes.ok) {
-      const bot = await botRes.json();
-      applyBotInfo(bot);
-    }
-  } catch {
-    pill.textContent = "20 Schemes · Telegram Bot Ready";
+  if (bot) {
+    applyBotInfo(bot);
   }
 }
 
@@ -92,21 +98,12 @@ function applyBotInfo(bot) {
 }
 
 async function loadSchemes() {
-  try {
-    let data = null;
-    const apiRes = await fetch("/api/schemes").catch(() => null);
-    if (apiRes && apiRes.ok) {
-      const json = await apiRes.json();
-      data = json.schemes;
-    } else {
-      const fallbackRes = await fetch("data/schemes.json");
-      if (fallbackRes.ok) {
-        data = await fallbackRes.json();
-      }
-    }
-    state.schemes = Array.isArray(data) ? data : [];
-  } catch {
-    state.schemes = [];
+  const apiJson = await fetchJsonIfOk("api/schemes");
+  if (apiJson && Array.isArray(apiJson.schemes)) {
+    state.schemes = apiJson.schemes;
+  } else {
+    const staticJson = await fetchJsonIfOk("data/schemes.json");
+    state.schemes = Array.isArray(staticJson) ? staticJson : [];
   }
   renderSchemes();
 }
