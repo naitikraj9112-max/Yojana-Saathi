@@ -1,0 +1,34 @@
+[project]
+name = "yojana-saathi"
+version = "0.1.0"
+description = "Voice-first AI companion for discovering and applying to Indian government welfare schemes, powered by Sarvam AI."
+readme = "README.md"
+authors = [
+    { name = "Naitik Raj", email = "naitikraj9112@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.2",
+    "httpx>=0.28.1",
+    "pydantic>=2.14.4",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "python-telegram-bot>=21.0",
+    "sarvamai>=0.1.50",
+    "uvicorn[standard]>=0.55.0",
+]
+
+[project.scripts]
+yojana-saathi = "yojana_saathi:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"

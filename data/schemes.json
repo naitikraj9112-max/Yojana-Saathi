@@ -1,0 +1,609 @@
+[
+  {
+    "id": "pm_kisan",
+    "name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "short_name": "PM-KISAN",
+    "ministry": "Ministry of Agriculture & Farmers Welfare",
+    "category": "farmer",
+    "level": "central",
+    "states": [],
+    "benefit_summary": "Rs. 6,000 per year in 3 equal installments of Rs. 2,000 directly into the farmer's Aadhaar-seeded bank account.",
+    "eligibility_summary": "Landholding farmer families owning cultivable land. Excludes income tax payers, serving/retired government employees (except Group D/MTS), and registered professionals (doctors, engineers, lawyers).",
+    "rules": {
+      "occupations": ["farmer"],
+      "requires_land": true,
+      "exclude_tax_payer": true,
+      "exclude_govt_employee": true
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land ownership records (Khatauni, Khasra, or Record of Rights)",
+      "Aadhaar-seeded Savings Bank Account Passbook",
+      "Active Mobile Number for OTP and status SMS"
+    ],
+    "apply_steps": [
+      "Keep your Aadhaar, land record (Khatauni/Patta), and Aadhaar-linked bank passbook ready.",
+      "Visit pmkisan.gov.in and select 'New Farmer Registration' (or visit your nearest CSC / village Patwari).",
+      "Enter your Aadhaar number, mobile number, state, and land details, then complete e-KYC via OTP or CSC biometric.",
+      "Verify registration status under 'Know Your Status' after State Nodal verification."
+    ],
+    "official_url": "https://pmkisan.gov.in",
+    "keywords": ["kisan", "farmer", "land", "zameen", "acre", "hectare", "samman nidhi", "6000", "agriculture", "kheti"]
+  },
+  {
+    "id": "pmfby",
+    "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "short_name": "PMFBY",
+    "ministry": "Ministry of Agriculture & Farmers Welfare",
+    "category": "farmer",
+    "level": "central",
+    "states": [],
+    "benefit_summary": "Subsidized crop insurance protecting farmers against yield loss from drought, flood, hailstorm, pests, and post-harvest calamities (farmer share capped at 2% Kharif, 1.5% Rabi, 5% commercial/horticultural).",
+    "eligibility_summary": "All farmers growing notified crops in notified areas during the season, including landowner farmers, sharecroppers, and tenant farmers.",
+    "rules": {
+      "occupations": ["farmer"]
+    },
+    "required_documents": [
+      "Aadhaar Card or Voter ID / PAN",
+      "Land ownership record or valid Tenancy/Sharecropping & Sowing Certificate",
+      "Bank Account Passbook (Aadhaar-linked)",
+      "Filled PMFBY crop insurance application form"
+    ],
+    "apply_steps": [
+      "Check whether your crop and tehsil/block are notified for the current Kharif or Rabi season on pmfby.gov.in.",
+      "If you have a crop loan/KCC, your bank enrolls you automatically unless you opt out; non-loanee farmers can apply at pmfby.gov.in, a bank branch, or a CSC before the seasonal cutoff date.",
+      "Upload land/tenancy proof and crop sowing details and pay the small farmer premium share."
+    ],
+    "official_url": "https://pmfby.gov.in",
+    "keywords": ["fasal", "bima", "crop", "insurance", "farmer", "kisan", "kharif", "rabi", "flood", "drought", "barish", "nuksan"]
+  },
+  {
+    "id": "kcc",
+    "name": "Kisan Credit Card (KCC)",
+    "short_name": "KCC",
+    "ministry": "Ministry of Agriculture & Farmers Welfare / NABARD",
+    "category": "farmer",
+    "level": "central",
+    "states": [],
+    "benefit_summary": "Revolving short-term agricultural and allied-activity credit at subsidized interest (effective 4% p.a. up to Rs. 3 lakh with prompt repayment subvention).",
+    "eligibility_summary": "Individual or joint cultivator farmers, tenant farmers, oral lessees, sharecroppers, and SHG/JLG farmer groups aged 18 or above.",
+    "rules": {
+      "occupations": ["farmer"],
+      "min_age": 18
+    },
+    "required_documents": [
+      "Aadhaar Card and Address Proof (Voter ID / Ration Card)",
+      "Land holding documents or Tenancy/Cultivation certificate",
+      "2 Passport-size photographs",
+      "Filled KCC application form (and collateral documents only if loan exceeds collateral-free limit)"
+    ],
+    "apply_steps": [
+      "Gather your Aadhaar, land/tenancy papers, and photos.",
+      "Apply at your nearest Rural Cooperative Bank, Regional Rural Bank, or Commercial Bank (or via CSC / PM-KISAN KCC camp).",
+      "Submit the KCC form for credit limit assessment based on your cropping pattern and acreage."
+    ],
+    "official_url": "https://www.myscheme.gov.in/schemes/kcc",
+    "keywords": ["kcc", "kisan credit card", "crop loan", "karz", "loan", "farmer", "kisan", "4 percent", "agriculture credit"]
+  },
+  {
+    "id": "pmmvy",
+    "name": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+    "short_name": "PMMVY",
+    "ministry": "Ministry of Women and Child Development",
+    "category": "women",
+    "level": "central",
+    "states": [],
+    "benefit_summary": "Direct cash maternity benefit of Rs. 5,000 for the first living child (in installments) and Rs. 6,000 if the second child is a girl child, supporting nutrition and wage compensation.",
+    "eligibility_summary": "Pregnant women and lactating mothers aged 18+ from socially/economically disadvantaged categories (annual family income under Rs. 8 lakh, BPL, SC/ST, e-Shram, MGNREGA, PM-JAY, or PM-KISAN beneficiaries), excluding regular Central/State/PSU employees.",
+    "rules": {
+      "gender": "female",
+      "min_age": 18,
+      "life_events": ["pregnant_or_lactating"],
+      "max_annual_income": 800000,
+      "exclude_govt_employee": true
+    },
+    "required_documents": [
+      "Mother and Child Protection (MCP) Card",
+      "Aadhaar Card of the pregnant/lactating mother",
+      "Aadhaar-seeded Bank or Post Office Account Passbook",
+      "Eligibility category proof (BPL card, Ration card, SC/ST certificate, e-Shram card, or Income certificate)"
+    ],
+    "apply_steps": [
+      "Register your pregnancy early at the nearest Anganwadi Centre (AWC) or with your ASHA/ANM worker to obtain the MCP Card.",
+      "Apply online via pmmvy.wcd.gov.in or submit the PMMVY form through your Anganwadi worker.",
+      "Ensure your bank account has Aadhaar DBT enabled so installments arrive directly."
+    ],
+    "official_url": "https://pmmvy.wcd.gov.in",
+    "keywords": ["matru vandana", "maternity", "pregnant", "garbhvati", "mother", "delivery", "bacha", "girl child", "anganwadi"]
+  },
+  {
+    "id": "ssy",
+    "name": "Sukanya Samriddhi Yojana (SSY)",
+    "short_name": "Sukanya Samriddhi",
+    "ministry": "Ministry of Finance",
+    "category": "women",
+    "level": "central",
+    "states": [],
+    "benefit_summary": "Government-backed small savings scheme for a girl child's higher education and marriage with high tax-free interest and minimal deposit starting at Rs. 250/year.",
+    "eligibility_summary": "Parents or legal guardians of a girl child below 10 years of age (maximum two accounts per family, with exceptions for twins/triplets).",
+    "rules": {
+      "has_girl_child_under_10": true
+    },
+    "required_documents": [
+      "Birth Certificate of the girl child",
+      "Parent or Legal Guardian's Aadhaar Card and PAN Card",
+      "Address Proof of parent/guardian",
+      "Passport-size photographs and initial deposit (minimum Rs. 250)"
+    ],
+    "apply_steps": [
+      "Collect the girl child's birth certificate and parent's Aadhaar, PAN, and photos.",
+      "Visit your nearest Post Office or an authorized public/private bank branch.",
+      "Fill out the SSY Account Opening Form (Form-1) and deposit at least Rs. 250 to activate the passbook."
+    ],
+    "official_url": "https://www.nsiindia.gov.in",
+    "keywords": ["sukanya", "samriddhi", "beti", "daughter", "girl child", "savings", "post office", "education", "marriage"]
+  },
+  {
+    "id": "pmuy",
+    "name": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+    "short_name": "Ujjwala Yojana",
+    "ministry": "Ministry of Petroleum and Natural Gas",
+    "category": "women",
+    "level": "central",
+    "states": [],
+    "benefit_summary": "Deposit-free LPG cooking gas connection plus financial support for the first refill and stove for adult women in low-income households.",
+    "eligibility_summary": "Adult woman aged 18+ from an eligible poor/deprived household (BPL, SC/ST, PMAY, Antyodaya, Most Backward Classes, Forest Dwellers, SECC-listed) with no existing LPG connection in the household.",
+    "rules": {
+      "gender": "female",
+      "min_age": 18,
+      "requires_bpl_or_deprived": true
+    },
+    "required_documents": [
+      "Aadhaar Card of the adult woman applicant (and family members for deduplication)",
+      "State Ration Card or Family Composition Certificate",
+      "Bank Account Number and IFSC Code",
+      "BPL / SC-ST / PMAY / SECC category proof and Passport-size photo"
+    ],
+    "apply_steps": [
+      "Confirm that no member of your household already holds an LPG connection.",
+      "Visit pmuy.gov.in ('Apply for New Ujjwala Connection') or visit your nearest Indane / Bharatgas / HP Gas distributor or CSC.",
+      "Submit the KYC form with your Aadhaar, Ration Card, and bank details for e-KYC and connection release."
+    ],
+    "official_url": "https://www.pmuy.gov.in",
+    "keywords": ["ujjwala", "lpg", "gas", "cylinder", "rasoi", "chulha", "bpl", "women", "cooking"]
+  },
+  {
+    "id": "lakhpati_didi",
+    "name": "Lakhpati Didi (DAY-NRLM SHG Empowerment)",
+    "short_name": "Lakhpati Didi",
+    "ministry": "Ministry of Rural Development",
+    "category": "women",
+    "level": "central",
+    "states": [],
+    "benefit_summary": "Enterprise training, market linkages, and low-interest Self-Help Group (SHG) financial support to help rural women achieve sustainable annual household income of Rs. 1 lakh or more.",
+    "eligibility_summary": "Women aged 18+ in rural areas who are active members (or willing to join) a Self-Help Group (SHG) under DAY-NRLM.",
+    "rules": {
+      "gender": "female",
+      "min_age": 18,
+      "rural_only": true
+    },
+    "required_documents": [
+      "SHG Membership Proof / Village Organisation ID (or enrollment via Gram Sabha/BMMU)",
+      "Aadhaar Card",
+      "Savings Bank Passbook (individual and/or SHG account)",
+      "Residence proof and Passport-size photographs"
+    ],
+    "apply_steps": [
+      "Join or verify your active membership in a DAY-NRLM Self-Help Group (Swayam Sahayata Samuh) in your Gram Panchayat.",
+      "Contact your Block Mission Management Unit (BMMU) or Community Resource Person (CRP) to enroll in a livelihood plan (agriculture, livestock, tailoring, digital sakhi, or micro-enterprise).",
+      "Complete skill training and access SHG revolving/community investment funds."
+    ],
+    "official_url": "https://lakhpatididi.gov.in",
+    "keywords": ["lakhpati didi", "shg", "self help group", "samuh", "mahila", "women", "rural", "business", "silai", "udyam"]
+  },
+  {
+    "id": "ladli_behna",
+    "name": "Mukhyamantri Ladli Behna Yojana (Madhya Pradesh)",
+    "short_name": "Ladli Behna (MP)",
+    "ministry": "Government of Madhya Pradesh (Women & Child Development Dept)",
+    "category": "women",
+    "level": "state",
+    "states": ["Madhya Pradesh"],
+    "benefit_summary": "Monthly direct cash transfer assistance to empower married, widowed, divorced, or deserted women residing in Madhya Pradesh.",
+    "eligibility_summary": "Permanent resident women of Madhya Pradesh aged 21 to 60 years (married, widowed, divorced, or deserted), family annual income below Rs. 2.5 lakh, non-income-tax-paying family, and not a regular government employee.",
+    "rules": {
+      "states": ["Madhya Pradesh"],
+      "gender": "female",
+      "min_age": 21,
+      "max_age": 60,
+      "marital_statuses": ["married", "widow", "divorced"],
+      "max_annual_income": 250000,
+      "exclude_tax_payer": true,
+      "exclude_govt_employee": true
+    },
+    "required_documents": [
+      "Samagra ID (Family & Member ID) with Aadhaar e-KYC completed",
+      "Aadhaar Card",
+      "DBT-enabled individual Bank Account Passbook",
+      "Madhya Pradesh Domicile / Residence proof and linked Mobile number"
+    ],
+    "apply_steps": [
+      "Verify that your Samagra ID e-KYC and bank account Aadhaar-DBT seeding are active.",
+      "Visit your Gram Panchayat, Ward Office, or designated Ladli Behna camp when registration windows are open.",
+      "Complete live photo capture and OTP verification; receive acknowledgment receipt."
+    ],
+    "official_url": "https://cmladlibahna.mp.gov.in",
+    "keywords": ["ladli behna", "madhya pradesh", "mp", "behna", "mahila", "monthly cash", "samagra"]
+  },
+  {
+    "id": "nsp_post_matric",
+    "name": "NSP Post-Matric Scholarships (SC / ST / OBC / Minority / EBC)",
+    "short_name": "NSP Scholarships",
+    "ministry": "Ministry of Social Justice & Empowerment / Tribal Affairs / Minority Affairs",
+    "category": "student",
+    "level": "central",
+    "states": [],
+    "benefit_summary": "Tuition fee reimbursement and monthly maintenance allowance for students studying in Class 11, Class 12, Diploma, UG, PG, or professional courses.",
+    "eligibility_summary": "Students aged 15-35 enrolled in recognized post-matric institutions who meet category income ceilings (typically Rs. 2.5 lakh/year for SC/ST/OBC/Minority Post-Matric; up to Rs. 8 lakh for top-class/EBC tiers) and minimum academic merit.",
+    "rules": {
+      "occupations": ["student"],
+      "min_age": 15,
+      "max_age": 35,
+      "max_annual_income": 800000
+    },
+    "required_documents": [
+      "NSP One-Time Registration (OTR) ID and Aadhaar Card",
+      "Previous qualifying exam marksheet (10th / 12th / degree)",
+      "Valid Income Certificate from Tehsildar/Competent Authority",
+      "Caste / Community / Disability Certificate (as applicable)",
+      "Institution Bonafide Student Certificate and current Fee Receipt",
+      "NPCI/Aadhaar-seeded Student Bank Passbook"
+    ],
+    "apply_steps": [
+      "Create your One-Time Registration (OTR) profile and face-authentication e-KYC on scholarships.gov.in (or NSP OTR app).",
+      "Log into the National Scholarship Portal, select the matching Central/State Post-Matric scheme for your category, and upload documents.",
+      "Submit and ask your school/college Nodal Officer to verify your application online."
+    ],
+    "official_url": "https://scholarships.gov.in",
+    "keywords": ["scholarship", "chhatravritti", "student", "college", "padhai", "school", "nsp", "fees", "sc", "st", "obc", "minority"]
+  },
+  {
+    "id": "pmkvy",
+    "name": "Pradhan Mantri Kaushal Vikas Yojana 4.0 (PMKVY)",
+    "short_name": "PMKVY 4.0",
+    "ministry": "Ministry of Skill Development and Entrepreneurship",
+    "category": "student",
+    "level": "central",
+    "states": [],
+    "benefit_summary": "Free industry-aligned short-term skill training, Skill India certification, and placement/apprenticeship support in modern trades (IT, solar, healthcare, retail, electronics, tailoring).",
+    "eligibility_summary": "Indian youth, students, school/college dropouts, or job-seekers aged 15 to 45 years with Aadhaar and bank account.",
+    "rules": {
+      "min_age": 15,
+      "max_age": 45,
+      "occupations": ["student", "unemployed", "unorganized_worker", "artisan", "daily_wage"]
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account details",
+      "Educational qualification certificate (if applicable to chosen job role)",
+      "Passport-size photograph"
+    ],
+    "apply_steps": [
+      "Visit skillindiadigital.gov.in (Skill India Digital Hub) and complete e-KYC with your Aadhaar and mobile number.",
+      "Search for nearby PMKVY Training Centres and pick an available course.",
+      "Enroll in the batch, attend training, and pass the assessment for government-recognized certification."
+    ],
+    "official_url": "https://www.skillindiadigital.gov.in",
+    "keywords": ["skill", "training", "kaushal", "pmkvy", "job", "rozgar", "course", "youth", "student", "certificate"]
+  },
+  {
+    "id": "ignoaps",
+    "name": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+    "short_name": "Old Age Pension (IGNOAPS)",
+    "ministry": "Ministry of Rural Development (NSAP)",
+    "category": "elder",
+    "level": "central",
+    "states": [],
+    "benefit_summary": "Monthly social security pension (Rs. 200/month central share for ages 60-79 and Rs. 500/month for age 80+, plus state government top-ups) credited directly to the senior citizen's account.",
+    "eligibility_summary": "Indian citizens aged 60 years or above belonging to a Below Poverty Line (BPL) household.",
+    "rules": {
+      "min_age": 60,
+      "requires_bpl": true
+    },
+    "required_documents": [
+      "BPL Card or SECC / State BPL list inclusion proof",
+      "Age proof (Aadhaar Card, Voter ID, or Birth Certificate)",
+      "Bank or Post Office Savings Account Passbook",
+      "Passport-size photographs"
+    ],
+    "apply_steps": [
+      "Verify that your household is listed in the BPL/SECC registry and keep your age proof ready.",
+      "Submit the NSAP Old Age Pension form at your Gram Panchayat (rural), Municipal Ward Office (urban), or nearest CSC / UMANG portal.",
+      "After verification by Block/District Social Welfare Officer, monthly pension starts via DBT."
+    ],
+    "official_url": "https://nsap.nic.in",
+    "keywords": ["old age", "pension", "vriddh", "budhapa", "senior citizen", "elder", "buzurg", "60", "bpl", "nsap"]
+  },
+  {
+    "id": "ignwps",
+    "name": "Indira Gandhi National Widow Pension Scheme (IGNWPS)",
+    "short_name": "Widow Pension (IGNWPS)",
+    "ministry": "Ministry of Rural Development (NSAP)",
+    "category": "elder",
+    "level": "central",
+    "states": [],
+    "benefit_summary": "Monthly financial pension (Rs. 300/month central share plus state top-up) for widows from BPL households to support basic living expenses.",
+    "eligibility_summary": "Widows aged 40 to 59 years belonging to a Below Poverty Line (BPL) household (after 60, beneficiaries transition to Old Age Pension tiers).",
+    "rules": {
+      "gender": "female",
+      "marital_statuses": ["widow"],
+      "min_age": 40,
+      "max_age": 59,
+      "requires_bpl": true
+    },
+    "required_documents": [
+      "Death Certificate of husband",
+      "BPL Card or BPL household proof",
+      "Age & Identity proof (Aadhaar Card / Voter ID)",
+      "Bank or Post Office Passbook",
+      "Passport-size photographs"
+    ],
+    "apply_steps": [
+      "Keep your husband's death certificate, BPL card, Aadhaar, and bank passbook ready.",
+      "Apply at your Gram Panchayat, Municipal Office, District Social Welfare Office, or nearest CSC.",
+      "Track approval through the NSAP or state social security portal."
+    ],
+    "official_url": "https://nsap.nic.in",
+    "keywords": ["widow", "vidhwa", "pension", "death certificate", "bpl", "women", "sahayata"]
+  },
+  {
+    "id": "igndps",
+    "name": "Indira Gandhi National Disability Pension Scheme (IGNDPS)",
+    "short_name": "Disability Pension (IGNDPS)",
+    "ministry": "Ministry of Rural Development (NSAP)",
+    "category": "elder",
+    "level": "central",
+    "states": [],
+    "benefit_summary": "Monthly financial pension (Rs. 300/month central share plus state top-up) for adults living with severe or multiple disabilities.",
+    "eligibility_summary": "Persons aged 18 years or above with certified severe/multiple disability of 80% or more belonging to a Below Poverty Line (BPL) household.",
+    "rules": {
+      "min_age": 18,
+      "requires_severe_disability": true,
+      "requires_bpl": true
+    },
+    "required_documents": [
+      "Unique Disability ID (UDID) Card or Government Disability Certificate showing 80% or more disability",
+      "BPL Card or BPL registry proof",
+      "Age and Identity Proof (Aadhaar Card / Voter ID)",
+      "Bank or Post Office Passbook and Passport photos"
+    ],
+    "apply_steps": [
+      "Ensure you have an official UDID card or medical board certificate showing 80%+ disability (register at swavlambancard.gov.in if needed).",
+      "Apply for IGNDPS at your Gram Panchayat, Municipal Office, District Social Welfare Office, or CSC with your BPL proof.",
+      "Pension is credited monthly after local verification."
+    ],
+    "official_url": "https://nsap.nic.in",
+    "keywords": ["disability", "divyang", "viklang", "pension", "udid", "80 percent", "handicapped", "bpl"]
+  },
+  {
+    "id": "e_shram",
+    "name": "e-Shram (National Database of Unorganised Workers)",
+    "short_name": "e-Shram Card",
+    "ministry": "Ministry of Labour and Employment",
+    "category": "worker",
+    "level": "central",
+    "states": [],
+    "benefit_summary": "Free Universal Account Number (UAN) e-Shram card acting as a single gateway to 20+ welfare, ration, housing, and social security schemes for unorganized workers.",
+    "eligibility_summary": "Unorganized workers (construction, agricultural, domestic, gig/platform, delivery, street vendors, weavers, drivers) aged 16 to 59 years who are NOT members of EPFO/ESIC and NOT income tax payers.",
+    "rules": {
+      "occupations": [
+        "unorganized_worker",
+        "farmer",
+        "street_vendor",
+        "artisan",
+        "daily_wage",
+        "domestic_worker",
+        "driver",
+        "construction_worker"
+      ],
+      "min_age": 16,
+      "max_age": 59,
+      "exclude_tax_payer": true,
+      "exclude_epfo_esic": true
+    },
+    "required_documents": [
+      "Aadhaar Card (linked to active mobile number for OTP, or biometric via CSC)",
+      "Savings Bank Account Number and IFSC Code",
+      "Active Mobile Number"
+    ],
+    "apply_steps": [
+      "Visit register.eshram.gov.in (or your nearest CSC if mobile is not linked to Aadhaar).",
+      "Verify via Aadhaar OTP, confirm your occupation code, skills, and bank details.",
+      "Download your e-Shram UAN Card immediately upon completion."
+    ],
+    "official_url": "https://eshram.gov.in",
+    "keywords": ["eshram", "e-shram", "shramik", "labour", "mazdoor", "worker", "gig", "driver", "maid", "unorganized", "uan"]
+  },
+  {
+    "id": "pm_sym",
+    "name": "Pradhan Mantri Shram Yogi Maan-dhan (PM-SYM)",
+    "short_name": "PM-SYM Pension",
+    "ministry": "Ministry of Labour and Employment",
+    "category": "worker",
+    "level": "central",
+    "states": [],
+    "benefit_summary": "Assured minimum pension of Rs. 3,000 per month after age 60, with the Central Government matching the worker's small monthly contribution (Rs. 55 to Rs. 200 depending on entry age) 100%.",
+    "eligibility_summary": "Unorganized workers aged 18 to 40 years with monthly income Rs. 15,000 or less, not covered under EPFO/ESIC/NPS and not an income tax payer.",
+    "rules": {
+      "occupations": [
+        "unorganized_worker",
+        "street_vendor",
+        "artisan",
+        "daily_wage",
+        "domestic_worker",
+        "driver",
+        "construction_worker"
+      ],
+      "min_age": 18,
+      "max_age": 40,
+      "max_monthly_income": 15000,
+      "exclude_tax_payer": true,
+      "exclude_epfo_esic": true
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Savings Bank or Jan Dhan Account Passbook with IFSC",
+      "Active Mobile Number"
+    ],
+    "apply_steps": [
+      "Keep your Aadhaar card, savings/Jan Dhan passbook, and small initial cash contribution ready.",
+      "Visit your nearest Common Service Centre (CSC) or register online at maandhan.in.",
+      "Complete Aadhaar verification and set up auto-debit consent to receive your Shram Yogi Pension Card."
+    ],
+    "official_url": "https://maandhan.in",
+    "keywords": ["pm-sym", "shram yogi", "maandhan", "3000 pension", "worker", "mazdoor", "unorganized", "15000"]
+  },
+  {
+    "id": "pm_vishwakarma",
+    "name": "PM Vishwakarma Yojana",
+    "short_name": "PM Vishwakarma",
+    "ministry": "Ministry of Micro, Small and Medium Enterprises",
+    "category": "worker",
+    "level": "central",
+    "states": [],
+    "benefit_summary": "Vishwakarma ID & Certificate, free skill training with Rs. 500/day stipend, Rs. 15,000 toolkit e-voucher, and collateral-free enterprise loans up to Rs. 3 lakh at 5% interest.",
+    "eligibility_summary": "Traditional artisans and craftspersons aged 18+ working with hands and tools in 18 listed trades (carpenter, blacksmith, tailor, potter, cobbler, mason, barber, goldsmith, washerman, weaver, etc.), excluding government employees and recent PMEGP/Mudra/SVANidhi borrowers.",
+    "rules": {
+      "occupations": ["artisan"],
+      "min_age": 18,
+      "exclude_govt_employee": true
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Aadhaar-linked Mobile Number",
+      "Ration Card (for family verification)",
+      "Bank Account details"
+    ],
+    "apply_steps": [
+      "Visit your nearest Common Service Centre (CSC) with Aadhaar, Ration Card, and bank passbook.",
+      "Complete biometric Aadhaar e-KYC and select your traditional trade on pmvishwakarma.gov.in.",
+      "Await 3-stage verification by Gram Panchayat/ULB, District Committee, and Screening Committee."
+    ],
+    "official_url": "https://pmvishwakarma.gov.in",
+    "keywords": ["vishwakarma", "artisan", "carpenter", "badhai", "darzi", "tailor", "kumhar", "lohar", "sonar", "rajmistri", "toolkit", "craft"]
+  },
+  {
+    "id": "pm_svanidhi",
+    "name": "PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi)",
+    "short_name": "PM SVANidhi",
+    "ministry": "Ministry of Housing and Urban Affairs",
+    "category": "worker",
+    "level": "central",
+    "states": [],
+    "benefit_summary": "Collateral-free working capital micro-loans for street vendors (Rs. 10,000 first loan, Rs. 20,000 second, Rs. 50,000 third) with 7% interest subsidy and digital payment cashback.",
+    "eligibility_summary": "Urban/peri-urban street vendors aged 18+ holding a Certificate of Vending (CoV), Municipal ID card, or Town Vending Committee Letter of Recommendation (LoR).",
+    "rules": {
+      "occupations": ["street_vendor"],
+      "min_age": 18,
+      "urban_only": true
+    },
+    "required_documents": [
+      "Certificate of Vending (CoV) / ULB Identity Card / Letter of Recommendation (LoR)",
+      "Aadhaar Card",
+      "Aadhaar-linked Mobile Number",
+      "Savings Bank or Jan Dhan Account details"
+    ],
+    "apply_steps": [
+      "Obtain your Certificate of Vending or Letter of Recommendation (LoR) from your Urban Local Body / Town Vending Committee if you don't already have one.",
+      "Apply on pmsvanidhi.mohua.gov.in or through a CSC / lending bank branch.",
+      "Complete KYC and choose your nearest bank/MFI for quick working capital disbursal."
+    ],
+    "official_url": "https://pmsvanidhi.mohua.gov.in",
+    "keywords": ["svanidhi", "street vendor", "thela", "patri", "hawker", "rehri", "working capital", "10000 loan", "urban"]
+  },
+  {
+    "id": "pm_mudra",
+    "name": "Pradhan Mantri Mudra Yojana (PMMY)",
+    "short_name": "Mudra Loan",
+    "ministry": "Ministry of Finance",
+    "category": "worker",
+    "level": "central",
+    "states": [],
+    "benefit_summary": "Collateral-free institutional micro-enterprise loans across Shishu (up to Rs. 50,000), Kishore (Rs. 50,000 to Rs. 5 lakh), and Tarun (Rs. 5 lakh to Rs. 10 lakh) categories.",
+    "eligibility_summary": "Any Indian citizen aged 18+ with a viable business plan for a non-farm income-generating micro/small enterprise (shop, manufacturing, repair, food stall, transport, or services) and clean credit history.",
+    "rules": {
+      "occupations": ["small_business", "artisan", "street_vendor", "driver", "unemployed"],
+      "min_age": 18
+    },
+    "required_documents": [
+      "Identity & Address Proof (Aadhaar Card, PAN Card, Voter ID)",
+      "Business plan or machinery/stock quotation",
+      "Proof of business address / Udyam registration (if existing)",
+      "Passport-size photos and last 6 months Bank Statement (for Kishore/Tarun)"
+    ],
+    "apply_steps": [
+      "Prepare a simple cost estimate/quotation for your shop, equipment, or working capital need.",
+      "Register on Udyam (udyamregistration.gov.in) if helpful and apply via jansamarth.in or your nearest Bank / NBFC / MFI branch.",
+      "Submit KYC and business profile for Shishu, Kishore, or Tarun loan sanction."
+    ],
+    "official_url": "https://www.jansamarth.in",
+    "keywords": ["mudra", "pmmy", "business loan", "dukan", "shop", "vyapar", "shishu", "kishore", "tarun", "self employed", "startup"]
+  },
+  {
+    "id": "pm_jay",
+    "name": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (PM-JAY)",
+    "short_name": "Ayushman Bharat (PM-JAY)",
+    "ministry": "Ministry of Health and Family Welfare",
+    "category": "health",
+    "level": "central",
+    "states": [],
+    "benefit_summary": "Cashless secondary and tertiary hospital treatment cover up to Rs. 5 lakh per family per year at empaneled public and private hospitals across India.",
+    "eligibility_summary": "Families listed under SECC-2011 / BPL / Ration Card / state-expanded criteria, AND ALL senior citizens aged 70+ regardless of income (Ayushman Vaya Vandana Card).",
+    "rules": {
+      "universal_if_age_gte": 70,
+      "requires_bpl_or_deprived": true
+    },
+    "required_documents": [
+      "Aadhaar Card (for e-KYC)",
+      "Ration Card or Family ID / SECC verification details (not required for 70+ Vaya Vandana income check)",
+      "Aadhaar-linked Mobile Number"
+    ],
+    "apply_steps": [
+      "Visit beneficiary.nha.gov.in or open the Ayushman App and log in via mobile OTP.",
+      "Search eligibility by Aadhaar / Ration Card / Family ID (or select the 70+ Senior Citizen Vaya Vandana option).",
+      "Complete Aadhaar e-KYC and download your Ayushman Card, or visit any CSC / empaneled hospital Ayushman Mitra desk."
+    ],
+    "official_url": "https://beneficiary.nha.gov.in",
+    "keywords": ["ayushman", "pm-jay", "pmjay", "health", "hospital", "ilaj", "bimari", "5 lakh", "medical", "treatment", "70 plus", "vaya vandana"]
+  },
+  {
+    "id": "pmay",
+    "name": "Pradhan Mantri Awas Yojana (PMAY-G / PMAY-U)",
+    "short_name": "PM Awas Yojana",
+    "ministry": "Ministry of Rural Development / Ministry of Housing and Urban Affairs",
+    "category": "housing",
+    "level": "central",
+    "states": [],
+    "benefit_summary": "Financial assistance or interest subsidy to construct or purchase a first pucca (permanent) house with basic amenities (toilet, LPG, electricity, water).",
+    "eligibility_summary": "Adult citizens/families who do NOT own any pucca house anywhere in India and have not previously received central housing assistance, within EWS/LIG income limits (up to Rs. 6 lakh/year in urban; SECC/Awaas+ deprivation in rural).",
+    "rules": {
+      "min_age": 18,
+      "requires_no_pucca_house": true,
+      "max_annual_income": 600000
+    },
+    "required_documents": [
+      "Aadhaar Card of all family members",
+      "Income Certificate / EWS or LIG proof",
+      "Affidavit confirming no pucca house ownership in India",
+      "Bank Account Passbook (Aadhaar-seeded) and Passport-size photos",
+      "Land / plot allotment proof (if constructing on own land)"
+    ],
+    "apply_steps": [
+      "For rural areas (PMAY-G): contact your Gram Panchayat / Block office to check inclusion in the Awaas+ / SECC beneficiary list.",
+      "For urban areas (PMAY-U 2.0): apply online via pmaymis.gov.in or through your Municipal Urban Local Body / CSC.",
+      "Keep family Aadhaar cards, income certificate, and no-pucca-house declaration ready for verification."
+    ],
+    "official_url": "https://pmaymis.gov.in",
+    "keywords": ["awas", "pmay", "house", "home", "ghar", "makan", "kacha", "pucca", "housing", "shelter"]
+  }
+]
